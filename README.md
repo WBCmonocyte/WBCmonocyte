@@ -1,16 +1,38 @@
-## Hi there 👋
 
-<!--
-**WBCmonocyte/WBCmonocyte** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Hi everyone 👋
 
-Here are some ideas to get you started:
+# Luu Khanh Toan
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm an Information Technology student at the Posts and Telecommunications
+Institute of Technology (PTIT), Vietnam.
+
+I'm interested in software engineering, backend development,
+and computer systems.
+
+[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=WBCmonocyte&show_icons=true)](https://github.com/anuraghazra/github-readme-stats)
+
+# My education
+
+- 2023 - Present: Bachelor of Information Technology,
+  High-Quality Program at PTIT.
+
+# Skills
+
+See [my technical skills](./skills.md).
+
+# My projects & products
+
+See [my projects](./projects.md).
+
+## My contributions
+
+See [my contributions](./contributions.md).
+
+## Certifications & Education
+
+See [my education and certifications](./education.md).
+
+## Contact
+
+- Location: Hanoi, Vietnam
+- GitHub: [WBCmonocyte](https://github.com/WBCmonocyte)
