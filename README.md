@@ -9,7 +9,7 @@ Institute of Technology (PTIT), Vietnam.
 I'm interested in software engineering, backend development,
 and computer systems.
 
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=WBCmonocyte&show_icons=true)](https://github.com/anuraghazra/github-readme-stats)
+[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=WBCmonocyte&show_icons=true&hide_rank=false&theme=github_dark)](https://github.com/anuraghazra/github-readme-stats)
 
 # My education
 
